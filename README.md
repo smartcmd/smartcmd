@@ -10,7 +10,7 @@
 
 #### 💬 CONTACT
 
-✈️ Telegram: @daoge_cmd  
+✈️ Telegram: @daodaoneko  
 🕹️ Discord: @daoge_cmd  
 📫 Email: lianyuanhao0@gmail.com  
 🔑 You can find my PGP public key [here](https://github.com/smartcmd/smartcmd/PUBLIC_KEY.pgp)  
